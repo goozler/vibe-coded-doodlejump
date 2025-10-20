@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+	<title>Doodle Jump TS</title>
+	<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+	<div id="app">
+		<canvas id="game"></canvas>
+		<div id="ui" aria-live="polite">
+			<div id="title" class="panel" role="dialog" aria-modal="true">
+				<h1>Doodle Jump TS</h1>
+				<button id="btnPlay" class="primary" autofocus>Play</button>
+				<div class="hint">Move: A/D or ←/→ • Shoot: Space • Pause: P • Mute: M • Debug: D</div>
+			</div>
+
+			<div id="pause" class="panel" role="dialog" aria-modal="true" hidden>
+				<h2>Paused</h2>
+				<button id="btnResume" class="primary" autofocus>Resume</button>
+				<button id="btnRestart">Restart</button>
+			</div>
+
+			<div id="gameover" class="panel" role="dialog" aria-modal="true" hidden>
+				<h2>Game Over</h2>
+				<div id="finalScore" class="hint"></div>
+				<button id="btnRestart2" class="primary" autofocus>Restart</button>
+			</div>
+
+			<div id="top-right">
+				<button id="btnPause" aria-label="Pause">⏸</button>
+				<button id="btnMute" aria-label="Mute">🔊</button>
+			</div>
+		</div>
+	</div>
+	<script type="module" src="./src/main.ts"></script>
+</body>
+</html>
+
